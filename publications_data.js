@@ -15,9 +15,27 @@ const PUBLICATIONS_DATA = [
         year: "2026",
         papers: [
             {
+                title: "Unveiling Interfacial Charge Transfer-Mediated Hydrogen Spillover of Ultra-Low-Loaded Ruthenium Catalysts on Hydrogen Tungsten Bronze Nanofibers",
+                authors: "Kyounghoon Jung,† Hee Jo Song,† Hyunseok Yoon,† Myeongcho Jang,† Yumin Park, Kyunggyu Kim, Andi Haryanto, Woong-Ju Kim, Chan Woo Lee, <strong>Seungho Yu*</strong>, Dong-Wan Kim*",
+                journal:  "Chinese Journal of Catalysis, 2026, accepted",
+                isCorresponding: true,
+                isCoFirst: true,
+                isOpenAccess: false,
+                image: ""
+            },
+            {
+                title: "Synergistically Accelerating Zn2+ Transport and Desolvation through Cation-Deficient Ion Channels in High-Performance Zn Metal Batteries",
+                authors: "Hyeongbeom Kang,† Jung Been Park,† Myeongcho Jang,† Min Sang Kim, <strong>Seungho Yu*</strong> and Dong-Wan Kim*",
+                journal: "<a href=\"https://doi.org/10.1002/cey2.70303\" target=\"_blank\" rel=\"noopener noreferrer\">Carbon Energy, 2026, e70303</a>", 
+                isCorresponding: true,
+                isCoFirst: true,
+                isOpenAccess: true,
+                image: "assets/images/papers/2026_zinc_transport.jpg"
+            },            
+            {
                 title: "Empirical Understanding of Li-ion Transport through Hetero-Grain Boundaries within Li-Electrolyte Interface for Stable Li Metal Anodes",
                 authors: "Jung Been Park,† Myeongcho Jang,† Min Sang Kim, Kyeongtae Park, Changhoon Choi, <strong>Seungho Yu*</strong>, and Dong-Wan Kim*",
-                journal: "<a href=\"https://doi.org/10.1002/adma.75383\" target=\"_blank\" rel=\"noopener noreferrer\">Advanced Materials, 2026, e75383</a>",
+                journal: "<a href=\"https://doi.org/10.1002/adma.75383\" target=\"_blank\" rel=\"noopener noreferrer\">Advanced Materials, 2026, 38, 65, e75383</a>",
                 isCorresponding: false,
                 isCoFirst: false, 
                 isOpenAccess: true,
@@ -32,15 +50,6 @@ const PUBLICATIONS_DATA = [
                 isOpenAccess: true,
                 image: ""
             }, 
-            {
-                title: "Unveiling Interfacial Charge Transfer-Mediated Hydrogen Spillover of Ultra-Low-Loaded Ruthenium Catalysts on Hydrogen Tungsten Bronze Nanofibers",
-                authors: "Kyounghoon Jung,† Hee Jo Song,† Hyunseok Yoon,† Myeongcho Jang,† Yumin Park, Kyunggyu Kim, Andi Haryanto, Woong-Ju Kim, Chan Woo Lee, <strong>Seungho Yu*</strong>, Dong-Wan Kim*",
-                journal:  "Chinese Journal of Catalysis, 2026, accepted",
-                isCorresponding: true,
-                isCoFirst: true,
-                isOpenAccess: false,
-                image: ""
-            },
             {
                 title: "Phase-Changeable Ion-Conducting Fillers for Sintering-Free Continuous Li+ Conduction Networks toward Oxide-Based All-Solid-State Batteries",
                 authors: "Yiseul Yoo, Mingony Kim, Yongheum Lee, Hyori Na, <strong>Seungho Yu</strong>, Dongjin Byun, Kyung Yoon Chung*, Hee-Dae Lim*",
@@ -67,15 +76,6 @@ const PUBLICATIONS_DATA = [
                 isCoFirst: true,
                 isOpenAccess: true,
                 image: ""
-            },
-            {
-                title: "Synergistically Accelerating Zn2+ Transport and Desolvation through Cation-Deficient Ion Channels in High-Performance Zn Metal Batteries",
-                authors: "Hyeongbeom Kang,† Jung Been Park,† Myeongcho Jang,† Min Sang Kim, <strong>Seungho Yu*</strong> and Dong-Wan Kim*",
-                journal: "<a href=\"https://doi.org/10.1002/cey2.70303\" target=\"_blank\" rel=\"noopener noreferrer\">Carbon Energy, 2026, e70303</a>", 
-                isCorresponding: true,
-                isCoFirst: true,
-                isOpenAccess: true,
-                image: "assets/images/papers/2026_zinc_transport.jpg"
             },
             {
                 title: "Inducing (101)-preferred orientation in Zn metal anodes via texture engineering for dendrite-free aqueous Zn-ion batteries",
