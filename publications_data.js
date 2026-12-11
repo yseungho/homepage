@@ -10,7 +10,19 @@
 
 const PUBLICATIONS_DATA = [
     
+{
+        year: "2027",
+        papers: [
+            {
+                title: "Machine learning-guided cathode interface design for sulfide- and halide-based all-solid-state sodium-ion batteries",
+                authors: "Myeongcho Jang,† Sehyeok Park,† Hun-Gi Jung, Kyung Yoon Chung, Kyeongsu Kim*, <strong>Seungho Yu*</strong>",
+                journal: "Journal of Energy Chemistry, accepted",
+                isCorresponding: true,
+                image: ""
+            }
 
+        ]
+ }
  {
         year: "2026",
         papers: [
