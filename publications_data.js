@@ -19,22 +19,21 @@ const PUBLICATIONS_DATA = [
                 journal: "Journal of Energy Chemistry, accepted",
                 isCorresponding: true,
                 image: ""
-            }
-
-        ]
- }
- {
-        year: "2026",
-        papers: [
+            },
             {
                 title: "Unveiling Interfacial Charge Transfer-Mediated Hydrogen Spillover of Ultra-Low-Loaded Ruthenium Catalysts on Hydrogen Tungsten Bronze Nanofibers",
                 authors: "Kyounghoon Jung,† Hee Jo Song,† Hyunseok Yoon,† Myeongcho Jang,† Yumin Park, Kyunggyu Kim, Andi Haryanto, Woong-Ju Kim, Chan Woo Lee, <strong>Seungho Yu*</strong>, Dong-Wan Kim*",
-                journal:  "Chinese Journal of Catalysis, 2026, accepted",
+                journal: "Chinese Journal of Catalysis, accepted",
                 isCorresponding: true,
                 isCoFirst: true,
                 isOpenAccess: false,
                 image: ""
-            },
+            }            
+        ]
+ },
+ {
+        year: "2026",
+        papers: [
             {
                 title: "Synergistically Accelerating Zn2+ Transport and Desolvation through Cation-Deficient Ion Channels in High-Performance Zn Metal Batteries",
                 authors: "Hyeongbeom Kang,† Jung Been Park,† Myeongcho Jang,† Min Sang Kim, <strong>Seungho Yu*</strong> and Dong-Wan Kim*",
